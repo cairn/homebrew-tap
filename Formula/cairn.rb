@@ -18,7 +18,7 @@ class Cairn < Formula
   on_linux do
     on_arm do
       url "https://github.com/cairn/cairn/releases/download/v0.3.12/cairn-code-linux-aarch64"
-      sha256 "63a10d4ac58250b8b59f2437fbeb1216cd5b8644ed622c38d795a1649d2"
+      sha256 "63a10d4ac58250b8b59f2437f2437fbeb1216cd5b8644ed622c38d795a1649d2"
     end
     on_intel do
       url "https://github.com/cairn/cairn/releases/download/v0.3.12/cairn-code-linux-x86_64"
